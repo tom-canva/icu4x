@@ -205,7 +205,7 @@ version = "0.0.0"
 dependencies = [
  "crlify",
  "icu",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_export",
  "icu_provider_registry",
  "icu_provider_source",
@@ -661,22 +661,45 @@ checksum = "460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5"
 
 [[package]]
 name = "databake"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ff6ee9e2d2afb173bcdeee45934c89ec341ab26f91c9933774fc15c2b58f83ef"
+dependencies = [
+ "databake-derive 0.2.0",
+ "proc-macro2",
+ "quote",
+]
+
+[[package]]
+name = "databake"
 version = "0.2.1"
 dependencies = [
- "databake-derive",
+ "databake-derive 0.2.2",
  "proc-macro2",
  "quote",
 ]
 
 [[package]]
 name = "databake-derive"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6834770958c7b84223607e49758ec0dde273c4df915e734aad50f62968a4c134"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+ "synstructure 0.13.2",
+]
+
+[[package]]
+name = "databake-derive"
 version = "0.2.2"
 dependencies = [
- "databake",
+ "databake 0.2.1",
  "proc-macro2",
  "quote",
  "syn 3.0.9",
- "synstructure",
+ "synstructure 0.14.0",
 ]
 
 [[package]]
@@ -820,7 +843,7 @@ name = "dump-json"
 version = "0.0.0"
 dependencies = [
  "icu",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_registry",
  "icu_provider_source",
  "serde_json",
@@ -955,7 +978,7 @@ dependencies = [
  "rand_pcg",
  "ryu",
  "smallvec",
- "writeable",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1272,17 +1295,17 @@ dependencies = [
  "icu_calendar",
  "icu_casemap",
  "icu_collator",
- "icu_collections",
+ "icu_collections 2.4.0",
  "icu_datetime",
  "icu_decimal",
  "icu_experimental",
  "icu_list",
  "icu_locale",
- "icu_normalizer",
+ "icu_normalizer 2.4.0",
  "icu_pattern",
  "icu_plurals",
- "icu_properties",
- "icu_provider",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_blob",
  "icu_provider_registry",
@@ -1290,7 +1313,7 @@ dependencies = [
  "icu_time",
  "jiff",
  "memchr",
- "writeable",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1301,7 +1324,7 @@ dependencies = [
  "displaydoc",
  "eyre",
  "icu",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_blob",
  "icu_provider_export",
  "icu_provider_registry",
@@ -1318,8 +1341,8 @@ dependencies = [
  "ecma402_traits",
  "fixed_decimal",
  "icu",
- "icu_provider",
- "writeable",
+ "icu_provider 2.4.0",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1349,13 +1372,13 @@ dependencies = [
  "calendrical_calculations",
  "chrono",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "icu",
  "icu_calendar_data",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_provider",
+ "icu_provider 2.4.0",
  "insta",
  "itertools 0.14.0",
  "ixdtf",
@@ -1364,9 +1387,9 @@ dependencies = [
  "serde_json",
  "simple_logger",
  "time",
- "tinystr",
+ "tinystr 0.8.5",
  "ureq",
- "zerovec",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1383,31 +1406,31 @@ dependencies = [
  "icu_calendar",
  "icu_casemap",
  "icu_collator",
- "icu_collections",
+ "icu_collections 2.4.0",
  "icu_datetime",
  "icu_decimal",
  "icu_experimental",
  "icu_list",
  "icu_locale",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_normalizer",
+ "icu_normalizer 2.4.0",
  "icu_plurals",
- "icu_properties",
- "icu_provider",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_blob",
  "icu_provider_fs",
  "icu_segmenter",
  "icu_time",
  "libc_alloc",
- "potential_utf",
+ "potential_utf 0.1.6",
  "simple_logger",
- "tinystr",
+ "tinystr 0.8.5",
  "unicode-bidi",
  "write16",
- "writeable",
- "zerovec",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1415,18 +1438,17 @@ name = "icu_casemap"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
- "icu",
- "icu_casemap_data",
- "icu_collections",
- "icu_locale_core",
- "icu_normalizer",
- "icu_properties",
- "icu_provider",
- "potential_utf",
+ "databake 0.2.0",
+ "icu_casemap_data 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_collections 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_locale_core 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_normalizer 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_properties 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_provider 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "potential_utf 0.1.6 (registry+https://github.com/rust-lang/crates.io-index)",
  "serde",
- "writeable",
- "zerovec",
+ "writeable 0.6.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1434,14 +1456,20 @@ name = "icu_casemap_data"
 version = "2.4.0"
 
 [[package]]
+name = "icu_casemap_data"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "71a5c321208537711696af55bc2ab5dad939e4f6e0aef92dd6a2555deceedf3a"
+
+[[package]]
 name = "icu_codepointtrie_builder"
 version = "0.0.0"
 dependencies = [
  "icu",
- "icu_collections",
+ "icu_collections 2.4.0",
  "wasmi",
  "wat",
- "zerovec",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1450,23 +1478,23 @@ version = "2.4.0"
 dependencies = [
  "atoi",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu",
  "icu_collator_data",
- "icu_collections",
- "icu_locale_core",
+ "icu_collections 2.4.0",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_normalizer",
- "icu_normalizer_data",
- "icu_properties",
- "icu_provider",
+ "icu_normalizer 2.4.0",
+ "icu_normalizer_data 2.4.0",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "serde",
  "serde_json",
  "smallvec",
  "utf16_iter",
  "utf8_iter",
- "zerovec",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1478,20 +1506,36 @@ name = "icu_collections"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "iai",
  "icu",
- "icu_properties",
+ "icu_properties 2.4.0",
  "postcard",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "serde_json",
  "toml",
  "utf8_iter",
- "yoke",
- "zerofrom",
- "zerovec",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "icu_collections"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd"
+dependencies = [
+ "databake 0.2.0",
+ "displaydoc",
+ "potential_utf 0.1.6 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde",
+ "utf8_iter",
+ "yoke 0.8.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerofrom 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1503,33 +1547,33 @@ dependencies = [
  "chrono",
  "chrono-tz",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "fixed_decimal",
  "icu",
  "icu_calendar",
  "icu_datetime_data",
  "icu_decimal",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
  "icu_pattern",
  "icu_plurals",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_blob",
  "icu_time",
  "itertools 0.14.0",
  "jiff",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "serde_json",
  "smallvec",
  "time",
- "tinystr",
+ "tinystr 0.8.5",
  "ureq",
- "writeable",
- "zerotrie",
- "zerovec",
+ "writeable 0.6.4",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1541,24 +1585,24 @@ name = "icu_decimal"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "fixed_decimal",
  "getrandom 0.3.4",
  "icu",
  "icu_decimal_data",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
  "icu_pattern",
  "icu_plurals",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "rand",
  "rand_distr",
  "rand_pcg",
  "serde",
- "writeable",
- "zerovec",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1570,39 +1614,39 @@ name = "icu_experimental"
 version = "0.7.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "either",
  "fixed_decimal",
  "icu",
  "icu_casemap",
- "icu_collections",
+ "icu_collections 2.4.0",
  "icu_decimal",
  "icu_experimental_data",
  "icu_list",
  "icu_locale",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
  "icu_locale_fallback_data",
- "icu_normalizer",
- "icu_normalizer_data",
+ "icu_normalizer 2.4.0",
+ "icu_normalizer_data 2.4.0",
  "icu_pattern",
  "icu_plurals",
- "icu_properties",
- "icu_properties_data",
- "icu_provider",
- "litemap",
+ "icu_properties 2.4.0",
+ "icu_properties_data 2.4.0",
+ "icu_provider 2.4.0",
+ "litemap 0.8.3",
  "log",
  "num-bigint",
  "num-rational",
  "num-traits",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "smallvec",
- "tinystr",
- "writeable",
- "zerotrie",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1630,7 +1674,7 @@ dependencies = [
  "icu",
  "icu_calendar",
  "icu_datetime",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_time",
  "libc",
  "windows",
@@ -1641,19 +1685,19 @@ name = "icu_list"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu",
  "icu_list_data",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_provider",
+ "icu_provider 2.4.0",
  "postcard",
  "regex-automata",
  "rmp-serde",
  "serde",
  "serde_json",
- "writeable",
- "zerovec",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1665,21 +1709,21 @@ name = "icu_locale"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "either",
  "icu",
- "icu_collections",
- "icu_locale_core",
+ "icu_collections 2.4.0",
+ "icu_locale_core 2.4.0",
  "icu_locale_data",
  "icu_locale_fallback",
  "icu_pattern",
- "icu_provider",
+ "icu_provider 2.4.0",
  "serde",
  "serde_json",
- "tinystr",
- "writeable",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1687,19 +1731,33 @@ name = "icu_locale_core"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "iai",
  "icu",
- "icu_provider",
- "litemap",
+ "icu_provider 2.4.0",
+ "litemap 0.8.3",
  "postcard",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "serde_json",
- "tinystr",
- "writeable",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "icu_locale_core"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0"
+dependencies = [
+ "displaydoc",
+ "litemap 0.8.3 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde",
+ "tinystr 0.8.5 (registry+https://github.com/rust-lang/crates.io-index)",
+ "writeable 0.6.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1711,17 +1769,17 @@ name = "icu_locale_fallback"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback_data",
- "icu_provider",
- "potential_utf",
+ "icu_provider 2.4.0",
+ "potential_utf 0.1.6",
  "serde",
  "serde_json",
- "tinystr",
- "writeable",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1734,20 +1792,37 @@ version = "2.4.0"
 dependencies = [
  "atoi",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "detone",
  "harfbuzz-traits",
  "icu",
- "icu_collections",
- "icu_normalizer_data",
- "icu_properties",
- "icu_provider",
+ "icu_collections 2.4.0",
+ "icu_normalizer_data 2.4.0",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "serde",
  "smallvec",
  "utf16_iter",
  "utf8_iter",
  "write16",
- "zerovec",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "icu_normalizer"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599"
+dependencies = [
+ "icu_collections 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_normalizer_data 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_properties 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_provider 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "smallvec",
+ "utf16_iter",
+ "utf8_iter",
+ "write16",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1755,21 +1830,27 @@ name = "icu_normalizer_data"
 version = "2.4.0"
 
 [[package]]
+name = "icu_normalizer_data"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc"
+
+[[package]]
 name = "icu_pattern"
 version = "0.5.1"
 dependencies = [
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "either",
- "litemap",
+ "litemap 0.8.3",
  "postcard",
  "rmp-serde",
  "serde",
  "serde_json",
- "writeable",
- "yoke",
- "zerofrom",
- "zerovec",
+ "writeable 0.6.4",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1777,18 +1858,18 @@ name = "icu_plurals"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "fixed_decimal",
  "icu",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
  "icu_plurals_data",
- "icu_provider",
+ "icu_provider 2.4.0",
  "postcard",
  "serde",
  "serde_json",
- "zerovec",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1799,19 +1880,35 @@ version = "2.4.0"
 name = "icu_properties"
 version = "2.4.0"
 dependencies = [
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "harfbuzz-traits",
  "icu",
- "icu_collections",
- "icu_locale_core",
- "icu_properties_data",
- "icu_provider",
+ "icu_collections 2.4.0",
+ "icu_locale_core 2.4.0",
+ "icu_properties_data 2.4.0",
+ "icu_provider 2.4.0",
  "log",
  "serde",
  "unicode-bidi",
- "zerotrie",
- "zerovec",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "icu_properties"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f"
+dependencies = [
+ "displaydoc",
+ "icu_collections 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_locale_core 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_properties_data 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "icu_provider 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde",
+ "zerotrie 0.2.5 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1819,28 +1916,54 @@ name = "icu_properties_data"
 version = "2.4.0"
 
 [[package]]
+name = "icu_properties_data"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf"
+
+[[package]]
 name = "icu_provider"
 version = "2.4.0"
 dependencies = [
  "bincode",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "erased-serde",
  "icu",
  "icu_locale",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_provider_adapters",
  "log",
  "postcard",
  "serde",
  "serde_json",
  "stable_deref_trait",
- "writeable",
- "yoke",
- "zerofrom",
- "zerotrie",
- "zerovec",
+ "writeable 0.6.4",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "icu_provider"
+version = "2.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514"
+dependencies = [
+ "databake 0.2.0",
+ "displaydoc",
+ "erased-serde",
+ "icu_locale_core 2.4.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "postcard",
+ "serde",
+ "stable_deref_trait",
+ "writeable 0.6.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "yoke 0.8.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerofrom 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerotrie 0.2.5 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1849,8 +1972,8 @@ version = "2.4.0"
 dependencies = [
  "icu_locale",
  "icu_locale_fallback",
- "icu_provider",
- "writeable",
+ "icu_provider 2.4.0",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1858,14 +1981,14 @@ name = "icu_provider_baked"
 version = "2.4.0"
 dependencies = [
  "crlify",
- "databake",
+ "databake 0.2.1",
  "heck 0.5.0",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_export",
  "icu_provider_registry",
  "log",
- "zerotrie",
- "zerovec",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1873,19 +1996,19 @@ name = "icu_provider_blob"
 version = "2.4.0"
 dependencies = [
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu_locale",
- "icu_locale_core",
- "icu_provider",
+ "icu_locale_core 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_export",
  "log",
  "postcard",
  "serde",
  "twox-hash",
- "writeable",
- "zerotrie",
- "zerovec",
+ "writeable 0.6.4",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -1896,9 +2019,9 @@ dependencies = [
  "elsa",
  "icu",
  "icu_locale",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_baked",
  "icu_provider_blob",
  "icu_provider_fs",
@@ -1907,7 +2030,7 @@ dependencies = [
  "postcard",
  "rayon",
  "simple_logger",
- "writeable",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1917,14 +2040,14 @@ dependencies = [
  "bincode",
  "criterion",
  "crlify",
- "icu_locale_core",
- "icu_provider",
+ "icu_locale_core 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_export",
  "postcard",
  "serde",
  "serde-json-core",
  "serde_json",
- "writeable",
+ "writeable 0.6.4",
 ]
 
 [[package]]
@@ -1932,7 +2055,7 @@ name = "icu_provider_registry"
 version = "2.4.0"
 dependencies = [
  "icu",
- "icu_provider",
+ "icu_provider 2.4.0",
 ]
 
 [[package]]
@@ -1944,33 +2067,33 @@ dependencies = [
  "flate2",
  "icu",
  "icu_pattern",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_export",
  "icu_provider_registry",
  "icu_segmenter",
  "icu_time",
  "itertools 0.14.0",
- "litemap",
+ "litemap 0.8.3",
  "log",
  "ndarray",
  "num-bigint",
  "num-rational",
  "num-traits",
  "parse-zoneinfo",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "serde-aux",
  "serde_json",
  "simple_logger",
  "tar",
- "tinystr",
+ "tinystr 0.8.5",
  "toml",
  "twox-hash",
  "ureq",
- "writeable",
- "zerotrie",
- "zerovec",
+ "writeable 0.6.4",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
  "zip",
 ]
 
@@ -1980,24 +2103,24 @@ version = "2.4.0"
 dependencies = [
  "core_maths",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu",
  "icu_benchmark_macros",
- "icu_collections",
- "icu_locale_core",
+ "icu_collections 2.4.0",
+ "icu_locale_core 2.4.0",
  "icu_locale_fallback",
- "icu_properties",
- "icu_provider",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "icu_segmenter_data",
  "itertools 0.14.0",
  "ndarray",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde",
  "serde_json",
  "smallvec",
  "utf8_iter",
- "zerotrie",
- "zerovec",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -2011,13 +2134,13 @@ dependencies = [
  "calendrical_calculations",
  "chrono",
  "chrono-tz",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "icu",
  "icu_calendar",
  "icu_datetime",
- "icu_locale_core",
- "icu_provider",
+ "icu_locale_core 2.4.0",
+ "icu_provider 2.4.0",
  "icu_provider_blob",
  "icu_time_data",
  "ixdtf",
@@ -2025,10 +2148,10 @@ dependencies = [
  "serde",
  "serde_json",
  "time",
- "tinystr",
- "writeable",
- "zerotrie",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -2211,15 +2334,24 @@ version = "0.8.3"
 dependencies = [
  "bincode",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "icu_benchmark_macros",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "postcard",
  "rand",
  "rkyv",
  "serde_core",
  "serde_json",
- "yoke",
+ "yoke 0.8.4",
+]
+
+[[package]]
+name = "litemap"
+version = "0.8.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
+dependencies = [
+ "serde_core",
 ]
 
 [[package]]
@@ -2260,24 +2392,24 @@ dependencies = [
 name = "md-tests"
 version = "0.0.0"
 dependencies = [
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "icu",
- "icu_provider",
+ "icu_provider 2.4.0",
  "icu_provider_adapters",
  "icu_provider_blob",
  "icu_provider_export",
  "icu_provider_fs",
  "icu_provider_source",
  "itertools 0.14.0",
- "litemap",
+ "litemap 0.8.3",
  "lru",
  "serde",
  "serde-aux",
  "time",
- "tinystr",
- "writeable",
- "zerovec",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -2364,19 +2496,19 @@ name = "noalloctest"
 version = "2.4.0"
 dependencies = [
  "icu_calendar",
- "icu_collections",
- "icu_locale_core",
- "icu_properties",
- "icu_provider",
+ "icu_collections 2.4.0",
+ "icu_locale_core 2.4.0",
+ "icu_properties 2.4.0",
+ "icu_provider 2.4.0",
  "icu_time",
- "litemap",
- "potential_utf",
- "tinystr",
- "writeable",
- "yoke",
- "zerofrom",
- "zerotrie",
- "zerovec",
+ "litemap 0.8.3",
+ "potential_utf 0.1.6",
+ "tinystr 0.8.5",
+ "writeable 0.6.4",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerotrie 0.2.5",
+ "zerovec 0.11.9",
 ]
 
 [[package]]
@@ -2626,11 +2758,22 @@ name = "potential_utf"
 version = "0.1.6"
 dependencies = [
  "bincode",
- "databake",
+ "databake 0.2.1",
  "serde_core",
  "serde_json",
- "writeable",
- "zerovec",
+ "writeable 0.6.4",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "potential_utf"
+version = "0.1.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661"
+dependencies = [
+ "serde_core",
+ "writeable 0.6.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -2864,7 +3007,7 @@ dependencies = [
  "indexmap",
  "log",
  "nom",
- "potential_utf",
+ "potential_utf 0.1.6",
  "serde_core",
 ]
 
@@ -3325,6 +3468,17 @@ dependencies = [
 
 [[package]]
 name = "synstructure"
+version = "0.13.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "728a70f3dbaf5bab7f0c4b1ac8d7ae5ea60a4b5549c8a5914361c99147a709d2"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+]
+
+[[package]]
+name = "synstructure"
 version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02"
@@ -3446,13 +3600,24 @@ version = "0.8.5"
 dependencies = [
  "bincode",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "postcard",
  "rand",
  "serde_core",
  "serde_json",
- "zerovec",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "tinystr"
+version = "0.8.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a"
+dependencies = [
+ "displaydoc",
+ "serde_core",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -4117,6 +4282,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "writeable"
+version = "0.6.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
+
+[[package]]
 name = "wyz"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4133,8 +4304,19 @@ dependencies = [
  "postcard",
  "serde",
  "stable_deref_trait",
- "yoke-derive",
- "zerofrom",
+ "yoke-derive 0.8.4",
+ "zerofrom 0.1.8",
+]
+
+[[package]]
+name = "yoke"
+version = "0.8.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3"
+dependencies = [
+ "stable_deref_trait",
+ "yoke-derive 0.8.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerofrom 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -4144,9 +4326,21 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.9",
- "synstructure",
- "yoke",
- "zerovec",
+ "synstructure 0.14.0",
+ "yoke 0.8.4",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "yoke-derive"
+version = "0.8.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.9",
+ "synstructure 0.14.0",
 ]
 
 [[package]]
@@ -4173,7 +4367,16 @@ dependencies = [
 name = "zerofrom"
 version = "0.1.8"
 dependencies = [
- "zerofrom-derive",
+ "zerofrom-derive 0.1.8",
+]
+
+[[package]]
+name = "zerofrom"
+version = "0.1.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272"
+dependencies = [
+ "zerofrom-derive 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -4183,9 +4386,21 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.9",
- "synstructure",
- "zerofrom",
- "zerovec",
+ "synstructure 0.14.0",
+ "zerofrom 0.1.8",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "zerofrom-derive"
+version = "0.1.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.9",
+ "synstructure 0.14.0",
 ]
 
 [[package]]
@@ -4200,12 +4415,12 @@ version = "0.2.5"
 dependencies = [
  "bincode",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "displaydoc",
  "icu_benchmark_macros",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "itertools 0.14.0",
- "litemap",
+ "litemap 0.8.3",
  "postcard",
  "rand",
  "rand_pcg",
@@ -4213,10 +4428,24 @@ dependencies = [
  "serde",
  "serde_core",
  "serde_json",
- "writeable",
- "yoke",
- "zerofrom",
- "zerovec",
+ "writeable 0.6.4",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "zerotrie"
+version = "0.2.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f"
+dependencies = [
+ "displaydoc",
+ "litemap 0.8.3 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_core",
+ "yoke 0.8.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerofrom 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec 0.11.9 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -4225,13 +4454,13 @@ version = "0.11.9"
 dependencies = [
  "bincode",
  "criterion",
- "databake",
+ "databake 0.2.1",
  "getrandom 0.3.4",
  "iai",
  "icu_benchmark_macros",
  "insta",
  "postcard",
- "potential_utf",
+ "potential_utf 0.1.6",
  "rand",
  "rand_distr",
  "rand_pcg",
@@ -4240,9 +4469,22 @@ dependencies = [
  "serde",
  "serde_json",
  "twox-hash",
- "yoke",
- "zerofrom",
- "zerovec-derive",
+ "yoke 0.8.4",
+ "zerofrom 0.1.8",
+ "zerovec-derive 0.11.7",
+]
+
+[[package]]
+name = "zerovec"
+version = "0.11.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40"
+dependencies = [
+ "databake 0.2.0",
+ "serde",
+ "yoke 0.8.4 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerofrom 0.1.8 (registry+https://github.com/rust-lang/crates.io-index)",
+ "zerovec-derive 0.11.7 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -4255,8 +4497,19 @@ dependencies = [
  "serde",
  "serde_json",
  "syn 3.0.9",
- "zerofrom",
- "zerovec",
+ "zerofrom 0.1.8",
+ "zerovec 0.11.9",
+]
+
+[[package]]
+name = "zerovec-derive"
+version = "0.11.7"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.9",
 ]
 
 [[package]]
@@ -4292,11 +4545,11 @@ dependencies = [
  "calendrical_calculations",
  "chrono",
  "chrono-tz",
- "icu_locale_core",
+ "icu_locale_core 2.4.0",
  "itertools 0.14.0",
  "jiff",
  "jiff-tzdb",
- "potential_utf",
+ "potential_utf 0.1.6",
  "resb",
  "serde",
 ]
